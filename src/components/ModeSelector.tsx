@@ -105,10 +105,10 @@ export default function ModeSelector({ onStartGame, theme, onToggleTheme }: Mode
             Đoán Tỉnh Thành
           </h1>
           <p
-            className="text-sm leading-relaxed max-w-[40ch]"
+            className="text-sm leading-relaxed max-w-[45ch]"
             style={{ color: 'var(--text-secondary)' }}
           >
-            Thử thách kiến thức địa lý qua ba chế độ chơi độc lập. Thiết kế theo phong cách tối giản.
+            Thử thách kiến thức địa lý qua ba chế độ chơi <span className="whitespace-nowrap">độc lập</span>.
           </p>
         </div>
 
