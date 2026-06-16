@@ -1,0 +1,569 @@
+[
+  {
+    "id": "an-giang",
+    "name": "An Giang",
+    "centroid": {
+      "lng": 105.28783741247454,
+      "lat": 10.548713542754108
+    },
+    "regions": "South"
+  },
+  {
+    "id": "ba-ria---vung-tau",
+    "name": "Bà Rịa - Vũng Tàu",
+    "centroid": {
+      "lng": 106.8700795269054,
+      "lat": 9.608222408237188
+    },
+    "regions": "South"
+  },
+  {
+    "id": "bac-lieu",
+    "name": "Bạc Liêu",
+    "centroid": {
+      "lng": 105.50786702953056,
+      "lat": 9.375510675979445
+    },
+    "regions": "South"
+  },
+  {
+    "id": "bac-giang",
+    "name": "Bắc Giang",
+    "centroid": {
+      "lng": 106.4462819818,
+      "lat": 21.378271049051943
+    },
+    "regions": "North"
+  },
+  {
+    "id": "bac-kan",
+    "name": "Bắc Kạn",
+    "centroid": {
+      "lng": 105.80859276963784,
+      "lat": 22.253479794908557
+    },
+    "regions": "North"
+  },
+  {
+    "id": "bac-ninh",
+    "name": "Bắc Ninh",
+    "centroid": {
+      "lng": 106.07599467288894,
+      "lat": 21.116980137607978
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ben-tre",
+    "name": "Bến Tre",
+    "centroid": {
+      "lng": 106.45835938553022,
+      "lat": 10.09266401660466
+    },
+    "regions": "South"
+  },
+  {
+    "id": "binh-duong",
+    "name": "Bình Dương",
+    "centroid": {
+      "lng": 106.68318062668621,
+      "lat": 11.198575132663997
+    },
+    "regions": "South"
+  },
+  {
+    "id": "binh-dinh",
+    "name": "Bình Định",
+    "centroid": {
+      "lng": 109.10887450787709,
+      "lat": 14.04336505463534
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "binh-phuoc",
+    "name": "Bình Phước",
+    "centroid": {
+      "lng": 106.92922101477289,
+      "lat": 11.69700502541952
+    },
+    "regions": "South"
+  },
+  {
+    "id": "binh-thuan",
+    "name": "Bình Thuận",
+    "centroid": {
+      "lng": 108.35049043833833,
+      "lat": 11.015447003050372
+    },
+    "regions": "South"
+  },
+  {
+    "id": "ca-mau",
+    "name": "Cà Mau",
+    "centroid": {
+      "lng": 104.9337472596167,
+      "lat": 8.904619558439125
+    },
+    "regions": "South"
+  },
+  {
+    "id": "cao-bang",
+    "name": "Cao Bằng",
+    "centroid": {
+      "lng": 106.12695098843795,
+      "lat": 22.766677500307622
+    },
+    "regions": "North"
+  },
+  {
+    "id": "can-tho",
+    "name": "Cần Thơ",
+    "centroid": {
+      "lng": 105.59745854781426,
+      "lat": 10.06606353285563
+    },
+    "regions": "South"
+  },
+  {
+    "id": "da-nang",
+    "name": "Đà Nẵng",
+    "centroid": {
+      "lng": 108.11786633261787,
+      "lat": 16.101897939393066
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "dak-lak",
+    "name": "Đắk Lắk",
+    "centroid": {
+      "lng": 108.28070291294549,
+      "lat": 12.717129613033244
+    },
+    "regions": "South"
+  },
+  {
+    "id": "dak-nong",
+    "name": "Đắk Nông",
+    "centroid": {
+      "lng": 107.71309247349173,
+      "lat": 12.142687272738982
+    },
+    "regions": "South"
+  },
+  {
+    "id": "dien-bien",
+    "name": "Điện Biên",
+    "centroid": {
+      "lng": 102.82396328982173,
+      "lat": 21.90708426798148
+    },
+    "regions": "North"
+  },
+  {
+    "id": "dong-nai",
+    "name": "Đồng Nai",
+    "centroid": {
+      "lng": 107.14126930068117,
+      "lat": 11.05656578985656
+    },
+    "regions": "South"
+  },
+  {
+    "id": "dong-thap",
+    "name": "Đồng Tháp",
+    "centroid": {
+      "lng": 105.57035674593632,
+      "lat": 10.536842617396847
+    },
+    "regions": "South"
+  },
+  {
+    "id": "gia-lai",
+    "name": "Gia Lai",
+    "centroid": {
+      "lng": 108.28562665650114,
+      "lat": 13.864549324123574
+    },
+    "regions": "South"
+  },
+  {
+    "id": "ha-giang",
+    "name": "Hà Giang",
+    "centroid": {
+      "lng": 105.01909181160785,
+      "lat": 22.777349619713913
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ha-nam",
+    "name": "Hà Nam",
+    "centroid": {
+      "lng": 105.96550843647087,
+      "lat": 20.529571744161462
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ha-noi",
+    "name": "Hà Nội",
+    "centroid": {
+      "lng": 105.71547353256133,
+      "lat": 20.994463644361186
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ha-tinh",
+    "name": "Hà Tĩnh",
+    "centroid": {
+      "lng": 105.80388955443631,
+      "lat": 18.229641190396038
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "hai-duong",
+    "name": "Hải Dương",
+    "centroid": {
+      "lng": 106.39520261273128,
+      "lat": 20.958053315249746
+    },
+    "regions": "North"
+  },
+  {
+    "id": "hai-phong",
+    "name": "Hải Phòng",
+    "centroid": {
+      "lng": 106.8985759730284,
+      "lat": 20.791961710581493
+    },
+    "regions": "North"
+  },
+  {
+    "id": "hau-giang",
+    "name": "Hậu Giang",
+    "centroid": {
+      "lng": 105.52747491327052,
+      "lat": 9.759127510531092
+    },
+    "regions": "South"
+  },
+  {
+    "id": "hoa-binh",
+    "name": "Hòa Bình",
+    "centroid": {
+      "lng": 105.34198589631643,
+      "lat": 20.725046082061667
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ho-chi-minh",
+    "name": "Hồ Chí Minh",
+    "centroid": {
+      "lng": 106.73620893698997,
+      "lat": 10.75739358152188
+    },
+    "regions": "South"
+  },
+  {
+    "id": "hung-yen",
+    "name": "Hưng Yên",
+    "centroid": {
+      "lng": 106.07822118850792,
+      "lat": 20.824678191845127
+    },
+    "regions": "North"
+  },
+  {
+    "id": "khanh-hoa",
+    "name": "Khánh Hòa",
+    "centroid": {
+      "lng": 109.23336813497671,
+      "lat": 12.35926894680712
+    },
+    "regions": "South"
+  },
+  {
+    "id": "kien-giang",
+    "name": "Kiên Giang",
+    "centroid": {
+      "lng": 104.46892100200446,
+      "lat": 10.001102954714694
+    },
+    "regions": "South"
+  },
+  {
+    "id": "kon-tum",
+    "name": "Kon Tum",
+    "centroid": {
+      "lng": 107.8489822992047,
+      "lat": 14.677292512592421
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "lai-chau",
+    "name": "Lai Châu",
+    "centroid": {
+      "lng": 103.11330162872767,
+      "lat": 22.344175623805008
+    },
+    "regions": "North"
+  },
+  {
+    "id": "lang-son",
+    "name": "Lạng Sơn",
+    "centroid": {
+      "lng": 106.67678729799307,
+      "lat": 21.824617786065392
+    },
+    "regions": "North"
+  },
+  {
+    "id": "lao-cai",
+    "name": "Lào Cai",
+    "centroid": {
+      "lng": 104.11061380160099,
+      "lat": 22.38633306008268
+    },
+    "regions": "North"
+  },
+  {
+    "id": "lam-dong",
+    "name": "Lâm Đồng",
+    "centroid": {
+      "lng": 107.98218987246912,
+      "lat": 11.797571306837604
+    },
+    "regions": "South"
+  },
+  {
+    "id": "long-an",
+    "name": "Long An",
+    "centroid": {
+      "lng": 106.33279608291582,
+      "lat": 10.64934847781833
+    },
+    "regions": "South"
+  },
+  {
+    "id": "nam-dinh",
+    "name": "Nam Định",
+    "centroid": {
+      "lng": 106.22708682325586,
+      "lat": 20.21969475484851
+    },
+    "regions": "North"
+  },
+  {
+    "id": "nghe-an",
+    "name": "Nghệ An",
+    "centroid": {
+      "lng": 104.90533671623137,
+      "lat": 19.328659621072166
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "ninh-binh",
+    "name": "Ninh Bình",
+    "centroid": {
+      "lng": 105.87341672840978,
+      "lat": 20.24336875927522
+    },
+    "regions": "North"
+  },
+  {
+    "id": "ninh-thuan",
+    "name": "Ninh Thuận",
+    "centroid": {
+      "lng": 108.96392299727476,
+      "lat": 11.694970392079702
+    },
+    "regions": "South"
+  },
+  {
+    "id": "phu-tho",
+    "name": "Phú Thọ",
+    "centroid": {
+      "lng": 105.10892038325147,
+      "lat": 21.328659809847974
+    },
+    "regions": "North"
+  },
+  {
+    "id": "phu-yen",
+    "name": "Phú Yên",
+    "centroid": {
+      "lng": 109.20143532868961,
+      "lat": 13.253844312807207
+    },
+    "regions": "South"
+  },
+  {
+    "id": "quang-binh",
+    "name": "Quảng Bình",
+    "centroid": {
+      "lng": 106.32936181721557,
+      "lat": 17.50856915957157
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "quang-nam",
+    "name": "Quảng Nam",
+    "centroid": {
+      "lng": 108.0076372050312,
+      "lat": 15.598202906917228
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "quang-ngai",
+    "name": "Quảng Ngãi",
+    "centroid": {
+      "lng": 108.69055948144789,
+      "lat": 14.993214465948247
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "quang-ninh",
+    "name": "Quảng Ninh",
+    "centroid": {
+      "lng": 107.38641580015936,
+      "lat": 21.068152988797756
+    },
+    "regions": "North"
+  },
+  {
+    "id": "quang-tri",
+    "name": "Quảng Trị",
+    "centroid": {
+      "lng": 106.89014770253843,
+      "lat": 16.68167852589107
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "soc-trang",
+    "name": "Sóc Trăng",
+    "centroid": {
+      "lng": 105.84449943728544,
+      "lat": 9.500856414703145
+    },
+    "regions": "South"
+  },
+  {
+    "id": "son-la",
+    "name": "Sơn La",
+    "centroid": {
+      "lng": 104.0995466549082,
+      "lat": 21.156506414552002
+    },
+    "regions": "North"
+  },
+  {
+    "id": "tay-ninh",
+    "name": "Tây Ninh",
+    "centroid": {
+      "lng": 106.20385793589833,
+      "lat": 11.371246246194897
+    },
+    "regions": "South"
+  },
+  {
+    "id": "thai-binh",
+    "name": "Thái Bình",
+    "centroid": {
+      "lng": 106.43261613522519,
+      "lat": 20.497330974866706
+    },
+    "regions": "North"
+  },
+  {
+    "id": "thai-nguyen",
+    "name": "Thái Nguyên",
+    "centroid": {
+      "lng": 105.83248572092447,
+      "lat": 21.685960816409878
+    },
+    "regions": "North"
+  },
+  {
+    "id": "thanh-hoa",
+    "name": "Thanh Hóa",
+    "centroid": {
+      "lng": 105.21674085169812,
+      "lat": 20.021211660084962
+    },
+    "regions": "North"
+  },
+  {
+    "id": "thua-thien-hue",
+    "name": "Thừa Thiên Huế",
+    "centroid": {
+      "lng": 107.5021832573919,
+      "lat": 16.305600844854283
+    },
+    "regions": "Central"
+  },
+  {
+    "id": "tien-giang",
+    "name": "Tiền Giang",
+    "centroid": {
+      "lng": 106.40418400026236,
+      "lat": 10.399224189782787
+    },
+    "regions": "South"
+  },
+  {
+    "id": "tra-vinh",
+    "name": "Trà Vinh",
+    "centroid": {
+      "lng": 106.25009507285978,
+      "lat": 9.825329077019136
+    },
+    "regions": "South"
+  },
+  {
+    "id": "tuyen-quang",
+    "name": "Tuyên Quang",
+    "centroid": {
+      "lng": 105.25828028262096,
+      "lat": 22.074089608916708
+    },
+    "regions": "North"
+  },
+  {
+    "id": "vinh-long",
+    "name": "Vĩnh Long",
+    "centroid": {
+      "lng": 105.97124309667029,
+      "lat": 10.098032410079615
+    },
+    "regions": "South"
+  },
+  {
+    "id": "vinh-phuc",
+    "name": "Vĩnh Phúc",
+    "centroid": {
+      "lng": 105.56719876532782,
+      "lat": 21.37401322773432
+    },
+    "regions": "North"
+  },
+  {
+    "id": "yen-bai",
+    "name": "Yên Bái",
+    "centroid": {
+      "lng": 104.60243575524274,
+      "lat": 21.801951768194122
+    },
+    "regions": "North"
+  }
+]

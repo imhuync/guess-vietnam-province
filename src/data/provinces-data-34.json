@@ -1,0 +1,332 @@
+[
+  {
+    "id": "an-giang",
+    "name": "An Giang",
+    "centroid": {
+      "lng": 104.55977024521619,
+      "lat": 10.041124083727436
+    },
+    "mergedFrom": "An Giang, Kiên Giang",
+    "regions": "South"
+  },
+  {
+    "id": "bac-ninh",
+    "name": "Bắc Ninh",
+    "centroid": {
+      "lng": 106.33787380650114,
+      "lat": 21.32143821415167
+    },
+    "mergedFrom": "Bắc Ninh, Bắc Giang",
+    "regions": "North"
+  },
+  {
+    "id": "ca-mau",
+    "name": "Cà Mau",
+    "centroid": {
+      "lng": 105.23128419118851,
+      "lat": 9.13681293472314
+    },
+    "mergedFrom": "Cà Mau, Bạc Liêu",
+    "regions": "South"
+  },
+  {
+    "id": "cao-bang",
+    "name": "Cao Bằng",
+    "centroid": {
+      "lng": 106.04969705923685,
+      "lat": 22.781771528670713
+    },
+    "mergedFrom": "Cao Bằng",
+    "regions": "North"
+  },
+  {
+    "id": "can-tho",
+    "name": "Cần Thơ",
+    "centroid": {
+      "lng": 105.68467281998427,
+      "lat": 9.538967439203654
+    },
+    "mergedFrom": "Cần Thơ, Sóc Trăng, Hậu Giang",
+    "regions": "South"
+  },
+  {
+    "id": "da-nang",
+    "name": "Đà Nẵng",
+    "centroid": {
+      "lng": 108.49126851526931,
+      "lat": 15.780232594084852
+    },
+    "mergedFrom": "Đà Nẵng, Quảng Nam",
+    "regions": "Central"
+  },
+  {
+    "id": "dak-lak",
+    "name": "Đắk Lắk",
+    "centroid": {
+      "lng": 108.70615238314564,
+      "lat": 13.006818976392543
+    },
+    "mergedFrom": "Đăk Lăk, Phú Yên",
+    "regions": "South"
+  },
+  {
+    "id": "dien-bien",
+    "name": "Điện Biên",
+    "centroid": {
+      "lng": 102.80601016341807,
+      "lat": 21.87578486874757
+    },
+    "mergedFrom": "Điện Biên",
+    "regions": "North"
+  },
+  {
+    "id": "dong-nai",
+    "name": "Đồng Nai",
+    "centroid": {
+      "lng": 106.97944196726553,
+      "lat": 11.361877235846125
+    },
+    "mergedFrom": "Đồng Nai, Bình Phước",
+    "regions": "South"
+  },
+  {
+    "id": "gia-lai",
+    "name": "Gia Lai",
+    "centroid": {
+      "lng": 108.71661463230733,
+      "lat": 13.837019575543819
+    },
+    "mergedFrom": "Gia Lai, Bình Định",
+    "regions": "South"
+  },
+  {
+    "id": "ha-noi",
+    "name": "Hà Nội",
+    "centroid": {
+      "lng": 105.72647632320675,
+      "lat": 21.009917373878427
+    },
+    "mergedFrom": "Hà Nội",
+    "regions": "North"
+  },
+  {
+    "id": "ha-tinh",
+    "name": "Hà Tĩnh",
+    "centroid": {
+      "lng": 105.82247688110941,
+      "lat": 18.26224916446419
+    },
+    "mergedFrom": "Hà Tĩnh",
+    "regions": "Central"
+  },
+  {
+    "id": "hai-phong",
+    "name": "Hải Phòng",
+    "centroid": {
+      "lng": 106.93941245619783,
+      "lat": 20.79084055213254
+    },
+    "mergedFrom": "Hải Phòng, Hải Dương",
+    "regions": "North"
+  },
+  {
+    "id": "hue",
+    "name": "Huế",
+    "centroid": {
+      "lng": 107.51853736946943,
+      "lat": 16.314660140365824
+    },
+    "mergedFrom": "Huế",
+    "regions": "Central"
+  },
+  {
+    "id": "hung-yen",
+    "name": "Hưng Yên",
+    "centroid": {
+      "lng": 106.21429690612645,
+      "lat": 20.747536148011356
+    },
+    "mergedFrom": "Hưng Yên, Thái Bình",
+    "regions": "North"
+  },
+  {
+    "id": "khanh-hoa",
+    "name": "Khánh Hòa",
+    "centroid": {
+      "lng": 113.48092796633077,
+      "lat": 10.020508911039773
+    },
+    "mergedFrom": "Khánh Hòa, Ninh Thuận",
+    "regions": "South"
+  },
+  {
+    "id": "lai-chau",
+    "name": "Lai Châu",
+    "centroid": {
+      "lng": 103.19322581975871,
+      "lat": 22.371354540991064
+    },
+    "mergedFrom": "Lai Châu",
+    "regions": "North"
+  },
+  {
+    "id": "lang-son",
+    "name": "Lạng Sơn",
+    "centroid": {
+      "lng": 106.0144447321711,
+      "lat": 10.51419710410565
+    },
+    "mergedFrom": "Lạng Sơn",
+    "regions": "South"
+  },
+  {
+    "id": "lao-cai",
+    "name": "Lào Cai",
+    "centroid": {
+      "lng": 104.23388164882172,
+      "lat": 22.18252813246556
+    },
+    "mergedFrom": "Lào Cai, Yên Bái",
+    "regions": "North"
+  },
+  {
+    "id": "lam-dong",
+    "name": "Lâm Đồng",
+    "centroid": {
+      "lng": 107.85530149803016,
+      "lat": 11.644500624204843
+    },
+    "mergedFrom": "Lâm Đồng, Đắk Nông, Bình Thuận",
+    "regions": "South"
+  },
+  {
+    "id": "nghe-an",
+    "name": "Nghệ An",
+    "centroid": {
+      "lng": 104.86628669729534,
+      "lat": 19.321841888259865
+    },
+    "mergedFrom": "Nghệ An",
+    "regions": "Central"
+  },
+  {
+    "id": "ninh-binh",
+    "name": "Ninh Bình",
+    "centroid": {
+      "lng": 105.9411646219858,
+      "lat": 20.363198769637908
+    },
+    "mergedFrom": "Hà Nam, Ninh Bình, Nam Định",
+    "regions": "North"
+  },
+  {
+    "id": "phu-tho",
+    "name": "Phú Thọ",
+    "centroid": {
+      "lng": 105.38523906982628,
+      "lat": 21.076933055668214
+    },
+    "mergedFrom": "Phú Thọ, Vĩnh Phúc, Hoà Bình",
+    "regions": "North"
+  },
+  {
+    "id": "quang-ngai",
+    "name": "Quảng Ngãi",
+    "centroid": {
+      "lng": 108.30753950504808,
+      "lat": 14.902939227180127
+    },
+    "mergedFrom": "Quảng Ngãi, Kon Tum",
+    "regions": "Central"
+  },
+  {
+    "id": "quang-ninh",
+    "name": "Quảng Ninh",
+    "centroid": {
+      "lng": 107.50613022568987,
+      "lat": 21.118098842421926
+    },
+    "mergedFrom": "Quảng Ninh",
+    "regions": "North"
+  },
+  {
+    "id": "quang-tri",
+    "name": "Quảng Trị",
+    "centroid": {
+      "lng": 106.71203546175306,
+      "lat": 17.130621961315796
+    },
+    "mergedFrom": "Quảng Trị, Quảng Bình",
+    "regions": "Central"
+  },
+  {
+    "id": "son-la",
+    "name": "Sơn La",
+    "centroid": {
+      "lng": 103.94838677747873,
+      "lat": 21.226684407464713
+    },
+    "mergedFrom": "Sơn La",
+    "regions": "North"
+  },
+  {
+    "id": "tay-ninh",
+    "name": "Tây Ninh",
+    "centroid": {
+      "lng": 106.41273444707208,
+      "lat": 10.91810573045659
+    },
+    "mergedFrom": "Tây Ninh, Long An",
+    "regions": "South"
+  },
+  {
+    "id": "thai-nguyen",
+    "name": "Thái Nguyên",
+    "centroid": {
+      "lng": 105.85337037770684,
+      "lat": 22.042896247829102
+    },
+    "mergedFrom": "Thái Nguyên, Bắc Kạn",
+    "regions": "North"
+  },
+  {
+    "id": "thanh-hoa",
+    "name": "Thanh Hóa",
+    "centroid": {
+      "lng": 105.31736611078146,
+      "lat": 19.883424434051502
+    },
+    "mergedFrom": "Thanh Hóa",
+    "regions": "North"
+  },
+  {
+    "id": "ho-chi-minh",
+    "name": "TP. Hồ Chí Minh",
+    "centroid": {
+      "lng": 106.84289839184342,
+      "lat": 10.828868979089126
+    },
+    "mergedFrom": "TP HCM, Bình Dương, Bà Rịa - Vũng Tàu",
+    "regions": "South"
+  },
+  {
+    "id": "tuyen-quang",
+    "name": "Tuyên Quang",
+    "centroid": {
+      "lng": 105.0641988278249,
+      "lat": 22.55519627569363
+    },
+    "mergedFrom": "Tuyên Quang, Hà Giang",
+    "regions": "North"
+  },
+  {
+    "id": "vinh-long",
+    "name": "Vĩnh Long",
+    "centroid": {
+      "lng": 106.16560012315578,
+      "lat": 10.041154687180185
+    },
+    "mergedFrom": "Vĩnh Long, Trà Vinh, Bến Tre",
+    "regions": "South"
+  }
+]

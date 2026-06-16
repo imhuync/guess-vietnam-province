@@ -1,26 +1,252 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+body {
+  /* Base - Light Mode */
+  --background: #fbfbfa; /* Warm bone/off-white background */
+  --surface-1: #ffffff;
+  --surface-2: #f4f3ef;
+  --surface-3: #eaeaec;
+
+  /* Accent (strictly black in light mode) */
+  --accent: #111111;
+  --accent-inverse: #ffffff;
+  --accent-dim: rgba(17, 17, 17, 0.05);
+  --accent-border: rgba(17, 17, 17, 0.15);
+  --accent-glow: transparent;
+
+  /* Text */
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --text-muted: #8e8d89;
+
+  /* Status (monochrome desaturated) */
+  --success: #111111;
+  --success-dim: rgba(17, 17, 17, 0.05);
+  --error: #777777;
+  --error-dim: rgba(119, 119, 119, 0.08);
+
+  /* Borders */
+  --border-color: rgba(17, 17, 17, 0.08);
+  --border-active: #111111;
+
+  /* Glass/Card */
+  --card-bg: #ffffff;
+  --card-border: rgba(17, 17, 17, 0.08);
+  --card-hover: rgba(17, 17, 17, 0.02);
+
+  /* Map province states in Light mode */
+  --map-province-default: #f4f3ef;
+  --map-province-stroke: #cccccc;
+  --map-province-hover: #e5e4de;
+  --map-province-selected: #111111;
+  --map-province-correct: #e3e2dc; /* Muted gray for completed */
+  --map-province-wrong: #f2eded; /* Muted desaturated wrong */
+  --map-province-highlight: #111111; /* Target to guess */
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
+/* Dark Mode (activated by prefers-color-scheme OR .dark class) */
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  :root:not(.light),
+  :root:not(.light) body {
+    --background: #111111; /* Off-black */
+    --surface-1: #181818;
+    --surface-2: #222222;
+    --surface-3: #2c2c2c;
+
+    /* Accent (strictly white in dark mode) */
+    --accent: #ffffff;
+    --accent-inverse: #111111;
+    --accent-dim: rgba(255, 255, 255, 0.08);
+    --accent-border: rgba(255, 255, 255, 0.15);
+    --accent-glow: transparent;
+
+    /* Text */
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --text-muted: #666666;
+
+    /* Status */
+    --success: #ffffff;
+    --success-dim: rgba(255, 255, 255, 0.08);
+    --error: #888888;
+    --error-dim: rgba(136, 136, 136, 0.1);
+
+    /* Borders */
+    --border-color: rgba(255, 255, 255, 0.08);
+    --border-active: #ffffff;
+
+    /* Glass/Card */
+    --card-bg: #181818;
+    --card-border: rgba(255, 255, 255, 0.08);
+    --card-hover: rgba(255, 255, 255, 0.02);
+
+    /* Map province states in Dark mode */
+    --map-province-default: #1c1c1c;
+    --map-province-stroke: #333333;
+    --map-province-hover: #2a2a2a;
+    --map-province-selected: #ffffff;
+    --map-province-correct: #2c2c2c;
+    --map-province-wrong: #241d1d;
+    --map-province-highlight: #ffffff;
   }
+}
+
+/* Explicit class override */
+html.dark,
+html.dark body {
+  --background: #111111;
+  --surface-1: #181818;
+  --surface-2: #222222;
+  --surface-3: #2c2c2c;
+
+  --accent: #ffffff;
+  --accent-inverse: #111111;
+  --accent-dim: rgba(255, 255, 255, 0.08);
+  --accent-border: rgba(255, 255, 255, 0.15);
+  --accent-glow: transparent;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #666666;
+
+  --success: #ffffff;
+  --success-dim: rgba(255, 255, 255, 0.08);
+  --error: #888888;
+  --error-dim: rgba(136, 136, 136, 0.1);
+
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-active: #ffffff;
+
+  --card-bg: #181818;
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-hover: rgba(255, 255, 255, 0.02);
+
+  --map-province-default: #1c1c1c;
+  --map-province-stroke: #333333;
+  --map-province-hover: #2a2a2a;
+  --map-province-selected: #ffffff;
+  --map-province-correct: #2c2c2c;
+  --map-province-wrong: #241d1d;
+  --map-province-highlight: #ffffff;
+}
+
+html.light,
+html.light body {
+  --background: #fbfbfa;
+  --surface-1: #ffffff;
+  --surface-2: #f4f3ef;
+  --surface-3: #eaeaec;
+
+  --accent: #111111;
+  --accent-inverse: #ffffff;
+  --accent-dim: rgba(17, 17, 17, 0.05);
+  --accent-border: rgba(17, 17, 17, 0.15);
+  --accent-glow: transparent;
+
+  --text-primary: #111111;
+  --text-secondary: #555555;
+  --text-muted: #8e8d89;
+
+  --success: #111111;
+  --success-dim: rgba(17, 17, 17, 0.05);
+  --error: #777777;
+  --error-dim: rgba(119, 119, 119, 0.08);
+
+  --border-color: rgba(17, 17, 17, 0.08);
+  --border-active: #111111;
+
+  --card-bg: #ffffff;
+  --card-border: rgba(17, 17, 17, 0.08);
+  --card-hover: rgba(17, 17, 17, 0.02);
+
+  --map-province-default: #f4f3ef;
+  --map-province-stroke: #cccccc;
+  --map-province-hover: #e5e4de;
+  --map-province-selected: #111111;
+  --map-province-correct: #e3e2dc;
+  --map-province-wrong: #f2eded;
+  --map-province-highlight: #111111;
+}
+
+* {
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+html {
+  font-family: 'Outfit', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
+
+/* ─── Typography ─── */
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.font-serif {
+  font-family: 'Instrument Serif', 'Newsreader', 'Playfair Display', serif;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* ─── Flat Minimalist Card / Surface ─── */
+.glass {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+}
+
+.glass-accent {
+  background: var(--accent-dim);
+  border: 1px solid var(--accent-border);
+}
+
+/* Keyframes */
+@keyframes shimmer-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-shimmer-in { animation: shimmer-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-scale-in { animation: scale-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-slide-up { animation: slide-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
