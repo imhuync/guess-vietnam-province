@@ -1,9 +1,8 @@
-'use client';
-
-import React, { useMemo, useState } from 'react';
+import React, { useMemo, useState, useEffect, useRef } from 'react';
 import geojson63 from '../data/vietnam-geojson-63.json';
 import geojson34 from '../data/vietnam-geojson-34.json';
 import { GameMode, GameType, GuessAttempt, Province } from '../hooks/useGameState';
+import { IconZoomIn, IconZoomOut, IconRefresh } from '@tabler/icons-react';
 
 interface VietnamMapProps {
   mode: GameMode;
@@ -31,6 +30,17 @@ export default function VietnamMap({
   gameState,
 }: VietnamMapProps) {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const [scale, setScale] = useState(1);
+  const [offset, setOffset] = useState({ x: 0, y: 0 });
+  const [isDragging, setIsDragging] = useState(false);
+  const [dragStart, setDragStart] = useState({ x: 0, y: 0 });
+  const hasDraggedRef = useRef(false);
+
+  // Reset zoom on mode, round, or gameType changes
+  useEffect(() => {
+    setScale(1);
+    setOffset({ x: 0, y: 0 });
+  }, [mode, highlightedProvinceId, gameType]);
 
   const geojson = useMemo(() => {
     const baseGeojson = mode === '63' ? geojson63 : geojson34;
@@ -81,13 +91,13 @@ export default function VietnamMap({
     const mapHeightVal = latRange;
 
     // Scaling factors to fit viewport with 4% padding
-    const scale = Math.min(width / mapWidthVal, height / mapHeightVal) * 0.96;
-    const xOffset = (width - mapWidthVal * scale) / 2;
-    const yOffset = (height - mapHeightVal * scale) / 2;
+    const scaleVal = Math.min(width / mapWidthVal, height / mapHeightVal) * 0.96;
+    const xOffset = (width - mapWidthVal * scaleVal) / 2;
+    const yOffset = (height - mapHeightVal * scaleVal) / 2;
 
     const project = (lng: number, lat: number) => {
-      const x = (lng - minLng) * cosLatAvg * scale + xOffset;
-      const y = height - ((lat - minLat) * scale + yOffset);
+      const x = (lng - minLng) * cosLatAvg * scaleVal + xOffset;
+      const y = height - ((lat - minLat) * scaleVal + yOffset);
       return { x, y };
     };
 
@@ -101,7 +111,7 @@ export default function VietnamMap({
       const name = f.properties.name;
       
       if (!f.geometry) return null;
-
+ 
       let d = '';
 
       const processRing = (ring: number[][]) => {
@@ -168,17 +178,96 @@ export default function VietnamMap({
     setHoveredId(null);
   };
 
+  const handleZoomIn = () => {
+    setScale(prev => Math.min(prev + 0.5, 4));
+  };
+
+  const handleZoomOut = () => {
+    setScale(prev => {
+      const next = Math.max(prev - 0.5, 1);
+      if (next === 1) setOffset({ x: 0, y: 0 });
+      return next;
+    });
+  };
+
+  const handleResetZoom = () => {
+    setScale(1);
+    setOffset({ x: 0, y: 0 });
+  };
+
+  const handleMouseDown = (e: React.MouseEvent<SVGSVGElement>) => {
+    if (scale <= 1) return;
+    setIsDragging(true);
+    hasDraggedRef.current = false;
+    setDragStart({ x: e.clientX - offset.x, y: e.clientY - offset.y });
+  };
+
+  const handleMouseMove = (e: React.MouseEvent<SVGSVGElement>) => {
+    if (!isDragging) return;
+    hasDraggedRef.current = true;
+    setOffset({
+      x: e.clientX - dragStart.x,
+      y: e.clientY - dragStart.y,
+    });
+  };
+
+  const handleMouseUp = () => {
+    setIsDragging(false);
+  };
+
+  const handleTouchStart = (e: React.TouchEvent<SVGSVGElement>) => {
+    if (scale <= 1) return;
+    setIsDragging(true);
+    hasDraggedRef.current = false;
+    const touch = e.touches[0];
+    setDragStart({ x: touch.clientX - offset.x, y: touch.clientY - offset.y });
+  };
+
+  const handleTouchMove = (e: React.TouchEvent<SVGSVGElement>) => {
+    if (!isDragging) return;
+    hasDraggedRef.current = true;
+    const touch = e.touches[0];
+    setOffset({
+      x: touch.clientX - dragStart.x,
+      y: touch.clientY - dragStart.y,
+    });
+  };
+
+  const handleTouchEnd = () => {
+    setIsDragging(false);
+  };
+
   return (
     <div className={`relative flex flex-col items-center select-none ${className}`}>
       <div
-        className="w-full max-w-[500px] relative overflow-visible rounded-[var(--radius-lg)] p-4 glass"
+        className="w-full max-w-[500px] relative overflow-hidden rounded-[var(--radius-lg)] p-4 glass"
       >
         <svg
           viewBox={`0 0 ${projection.width} ${projection.height}`}
           className="w-full h-auto max-h-[65vh] relative overflow-visible"
-          style={{ cursor: gameType === 'shape' ? 'default' : 'pointer' }}
+          style={{
+            cursor: gameType === 'shape'
+              ? 'default'
+              : scale > 1
+                ? (isDragging ? 'grabbing' : 'grab')
+                : 'pointer',
+            touchAction: scale > 1 ? 'none' : 'auto'
+          }}
+          onMouseDown={handleMouseDown}
+          onMouseMove={handleMouseMove}
+          onMouseUp={handleMouseUp}
+          onMouseLeave={handleMouseUp}
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
         >
-          <g>
+          <g
+            style={{
+              transform: `translate(${offset.x}px, ${offset.y}px) scale(${scale})`,
+              transformOrigin: 'center',
+              transition: isDragging ? 'none' : 'transform 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
+            }}
+          >
             {paths.map(path => {
               if (!path) return null;
               const baseStyle = getProvinceStyle(path.id);
@@ -193,7 +282,11 @@ export default function VietnamMap({
                     outline: 'none',
                     cursor: gameType === 'shape' ? 'default' : 'pointer',
                   }}
-                  onClick={gameType === 'shape' ? undefined : () => onProvinceClick(path.id)}
+                  onClick={gameType === 'shape' ? undefined : (e) => {
+                    // Prevent trigger click when dragging
+                    if (hasDraggedRef.current) return;
+                    onProvinceClick(path.id);
+                  }}
                   onMouseOver={gameType === 'shape' ? undefined : () => setHoveredId(path.id)}
                   onMouseOut={gameType === 'shape' ? undefined : handleMouseOut}
                 />
@@ -202,6 +295,34 @@ export default function VietnamMap({
           </g>
         </svg>
 
+        {/* Zoom controls */}
+        {gameType !== 'shape' && (
+          <div className="absolute bottom-4 right-4 flex flex-col gap-1.5 z-20">
+            {scale > 1 && (
+              <button
+                onClick={handleResetZoom}
+                className="w-8 h-8 flex items-center justify-center rounded-[var(--radius-sm)] border cursor-pointer select-none transition-colors duration-150 bg-[var(--surface-1)] hover:bg-[var(--card-hover)] text-[var(--text-secondary)] border-[var(--border-color)] shadow-sm"
+                title="Đặt lại bản đồ"
+              >
+                <IconRefresh size={14} stroke={1.8} />
+              </button>
+            )}
+            <button
+              onClick={handleZoomIn}
+              className="w-8 h-8 flex items-center justify-center rounded-[var(--radius-sm)] border cursor-pointer select-none transition-colors duration-150 bg-[var(--surface-1)] hover:bg-[var(--card-hover)] text-[var(--text-primary)] border-[var(--border-color)] shadow-sm"
+              title="Phóng to"
+            >
+              <IconZoomIn size={15} stroke={1.8} />
+            </button>
+            <button
+              onClick={handleZoomOut}
+              className="w-8 h-8 flex items-center justify-center rounded-[var(--radius-sm)] border cursor-pointer select-none transition-colors duration-150 bg-[var(--surface-1)] hover:bg-[var(--card-hover)] text-[var(--text-primary)] border-[var(--border-color)] shadow-sm"
+              title="Thu nhỏ"
+            >
+              <IconZoomOut size={15} stroke={1.8} />
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
